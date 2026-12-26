@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+<!-- mib2h organization picture. Own drawing, CC0; rocket from mib2h-settings. -->
+<defs>
+    <linearGradient id="hull" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#5d6166"/><stop offset=".14" stop-color="#a9adb1"/><stop offset=".32" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#c9ccd0"/><stop offset=".74" stop-color="#7b7f85"/><stop offset=".92" stop-color="#3f4247"/>
+      <stop offset="1" stop-color="#8b8f95"/>
+    </linearGradient>
+    <linearGradient id="nose" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3e4145"/><stop offset=".3" stop-color="#d9dce0"/><stop offset=".55" stop-color="#85898e"/>
+      <stop offset="1" stop-color="#2b2d31"/>
+    </linearGradient>
+    <linearGradient id="finL" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#a4a8ad"/><stop offset="1" stop-color="#55595e"/>
+    </linearGradient>
+    <linearGradient id="finR" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#9a9ea3"/><stop offset=".6" stop-color="#4a4d52"/><stop offset="1" stop-color="#26282b"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".36" cy=".3" r=".8">
+      <stop offset="0" stop-color="#c7d3dd"/><stop offset=".35" stop-color="#4b5661"/><stop offset="1" stop-color="#0b0e12"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#ffd873"/><stop offset=".7" stop-color="#ff6a1f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#e01b1b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.3"/></filter>
+    <filter id="lit"><feComponentTransfer>
+      <feFuncR type="linear" slope="1.13" intercept=".05"/><feFuncG type="linear" slope="1.13" intercept=".05"/><feFuncB type="linear" slope="1.13" intercept=".05"/>
+    </feComponentTransfer></filter>
+    <g id="rocket" stroke-linejoin="round">
+      <!-- far fins, then body, nose, near fin -->
+      <path d="M33 50 C22 55 17 64 17 77 C23 71 29 69 35 69 Z" fill="url(#finL)" stroke="#2a2c2f" stroke-width=".7"/>
+      <path d="M55 50 C66 55 71 64 71 77 C65 71 59 69 53 69 Z" fill="url(#finR)" stroke="#1c1d1f" stroke-width=".7"/>
+      <path d="M37 69 L51 69 L49 74.5 L39 74.5 Z" fill="url(#nose)" stroke="#1c1d1f" stroke-width=".6"/>
+      <path d="M44 7 C55 18 59 32 58 46 C57.400 56 54.500 64 52 70 L36 70 C33.500 64 30.600 56 30 46 C29 32 33 18 44 7 Z"
+            fill="url(#hull)" stroke="#2f3135" stroke-width=".7"/>
+      <path d="M44 7 C49.300 12.300 53 18.500 55.300 25.200 C48 28.600 40 28.600 32.700 25.200 C35 18.500 38.700 12.300 44 7 Z" fill="url(#nose)"/>
+      <path d="M32.700 25.200 C40 28.600 48 28.600 55.300 25.200" fill="none" stroke="#f4f6f8" stroke-width=".9" stroke-opacity=".85"/>
+      <path d="M31.900 58 C39 61.300 49 61.300 56.100 58" fill="none" stroke="#3a3c40" stroke-width="1"/>
+      <path d="M32.100 59.200 C39 62.500 49 62.500 55.900 59.200" fill="none" stroke="#ffffff" stroke-width=".6" stroke-opacity=".7"/>
+      <circle cx="44" cy="40" r="7.600" fill="#e9ecef" stroke="#3a3d41" stroke-width=".8"/>
+      <circle cx="44" cy="40" r="5.500" fill="url(#glass)" stroke="#202326" stroke-width=".7"/>
+      <path d="M40.300 38.500 C40.900 36.400 42.600 35.300 44.600 35.400" fill="none" stroke="#fff" stroke-width="1.100" stroke-linecap="round"/>
+      <path d="M42 55 L46 55 L46.800 79 L44 82 L41.200 79 Z" fill="url(#finL)" stroke="#2a2c2f" stroke-width=".7"/>
+      <path d="M36.200 20 C33.700 27 32.900 36 33.700 46" fill="none" stroke="#fff" stroke-width="1.300" stroke-opacity=".55" stroke-linecap="round"/>
+    </g>
+  
+<radialGradient id="bg" cx=".5" cy=".44" r=".72"><stop offset="0" stop-color="#2b323b"/><stop offset=".6" stop-color="#12161b"/><stop offset="1" stop-color="#07090b"/></radialGradient>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="90" y1="420" x2="420" y2="90"><stop offset="0" stop-color="#e01b1b"/><stop offset=".5" stop-color="#ff6a1f"/><stop offset="1" stop-color="#ffd873"/></linearGradient>
+<filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<g transform="translate(0 26)">
+<path d="M99.02 412.98 A222 222 0 1 1 412.98 412.98" fill="none" stroke="#39404a" stroke-width="11" stroke-linecap="round"/>
+<path d="M99.02 412.98 A222 222 0 1 1 420.98 107.45" fill="none" stroke="url(#sweep)" stroke-width="16" stroke-linecap="round" filter="url(#glow)" opacity=".6"/>
+<path d="M99.02 412.98 A222 222 0 1 1 420.98 107.45" fill="none" stroke="url(#sweep)" stroke-width="11" stroke-linecap="round"/>
+<path d="M109.63 402.37 L128.72 383.28" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M93.44 384.15 L104.43 375.49" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M79.50 364.16 L91.44 356.84" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M68.01 342.66 L80.73 336.80" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M59.13 319.97 L72.45 315.64" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M52.98 296.38 L79.46 291.12" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M49.64 272.24 L63.59 271.14" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M49.16 247.87 L63.15 248.42" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M51.55 223.62 L65.38 225.81" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M56.77 199.81 L70.25 203.61" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M64.76 176.78 L89.70 187.12" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M75.39 154.86 L87.61 161.70" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M88.53 134.33 L99.86 142.56" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M104.00 115.49 L114.28 124.99" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M121.56 98.60 L130.66 109.24" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M141.00 83.89 L156.00 106.34" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M162.02 71.56 L168.38 84.04" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M184.35 61.79 L189.20 74.93" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M207.68 54.72 L210.95 68.33" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M231.67 50.43 L233.32 64.34" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M256.00 49.00 L256.00 76.00" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M280.33 50.43 L278.68 64.34" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M304.32 54.72 L301.05 68.33" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M327.65 61.79 L322.80 74.93" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M349.98 71.56 L343.62 84.04" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M371.00 83.89 L356.00 106.34" stroke="#f2f4f6" stroke-width="6.5" stroke-linecap="round"/><path d="M390.44 98.60 L381.34 109.24" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M408.00 115.49 L397.72 124.99" stroke="#f2f4f6" stroke-width="2.6" stroke-linecap="round"/><path d="M423.47 134.33 L412.14 142.56" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M436.61 154.86 L424.39 161.70" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M447.24 176.78 L422.30 187.12" stroke="#6d737b" stroke-width="6.5" stroke-linecap="round"/><path d="M455.23 199.81 L441.75 203.61" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M460.45 223.62 L446.62 225.81" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M462.84 247.87 L448.85 248.42" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M462.36 272.24 L448.41 271.14" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M459.02 296.38 L432.54 291.12" stroke="#6d737b" stroke-width="6.5" stroke-linecap="round"/><path d="M452.87 319.97 L439.55 315.64" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M443.99 342.66 L431.27 336.80" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M432.50 364.16 L420.56 356.84" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M418.56 384.15 L407.57 375.49" stroke="#6d737b" stroke-width="2.6" stroke-linecap="round"/><path d="M402.37 402.37 L383.28 383.28" stroke="#6d737b" stroke-width="6.5" stroke-linecap="round"/>
+<g transform="translate(256 256) rotate(45) scale(3.55) translate(-44 -50)">
+<path d="M37.5 73 C35 82 40 87 44 98 C48 87 53 82 50.5 73 Z" fill="url(#fire)" filter="url(#soft)"/>
+<path d="M40 73 C39 79 42 82 44 90 C46 82 49 79 48 73 Z" fill="url(#fire)"/>
+<use href="#rocket" filter="url(#lit)"/></g></g></svg>
