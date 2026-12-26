@@ -2,8 +2,6 @@
 
 Free, open add-ons for the Harman **MIB2 High / MIB2.5 High** head units in VW, Skoda, SEAT and Audi cars.
 
-<img src="https://raw.githubusercontent.com/mib2h/.github/main/profile/mib2h-1024.png" width="140" align="right" alt="A silver rocket in front of a cockpit dial">
-
 > **Check first:** your firmware name must start with `MHI2_`.
 > Not for MIB1, MIB2 Standard, MIB3 or `MHI2Q_`.
 
